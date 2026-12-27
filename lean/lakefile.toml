@@ -1,0 +1,10 @@
+name = "KStrongThresholdCert"
+version = "1.0.0"
+defaultTargets = ["KStrongThresholdCert"]
+
+[leanOptions]
+autoImplicit = false
+warningAsError = true
+
+[[lean_lib]]
+name = "KStrongThresholdCert"

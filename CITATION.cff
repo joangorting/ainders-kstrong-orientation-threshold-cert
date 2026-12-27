@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "The Exact Sharp Threshold n >= 3k + 1 for k-Strong Orientations of Digraphs under Minimum Semidegree delta^0(D) >= floor((n + k - 1)/2): Complete Proof and Pure Zero-Mathlib Lean 4 Formalization"
+message: "If you use this formalization, manuscript, or verification suite, please cite it using the metadata in this file."
+type: software
+authors:
+  - family-names: "Houlberg"
+    given-names: "Anders"
+    orcid: "https://orcid.org/0009-0001-5943-3957"
+    email: "anders@ainders.dk"
+    affiliation: "Ainders Math Lab, Copenhagen, Denmark"
+date-released: "2026-12-27"
+license: "MIT"
+keywords:
+  - "digraphs"
+  - "k-strong orientations"
+  - "minimum semidegree"
+  - "sharp threshold"
+  - "Hakimi orientation theorem"
+  - "Lean 4"
+  - "formal verification"

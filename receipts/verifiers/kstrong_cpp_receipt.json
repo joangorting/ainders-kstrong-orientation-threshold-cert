@@ -1,0 +1,53 @@
+{
+  "constants": {
+    "C_reg1": 8,
+    "C_reg2": 13,
+    "K_part": 3000,
+    "Lambda_reg1": 2,
+    "Lambda_reg2": 4,
+    "R_reg1": 23,
+    "R_reg2": 44,
+    "T_disagree": 48,
+    "n0_threshold": 1000000000
+  },
+  "exact_inequalities": {
+    "check_names": [
+      "step_16_11",
+      "step_8_5",
+      "step_64_55",
+      "step_343_250",
+      "step_4096_1875",
+      "pow_101_120_ge",
+      "small_hakimi_divisor",
+      "small_hakimi_B834",
+      "reservoir_conversion_32_7_8",
+      "reg1_vertex_tail",
+      "reg1_low_cuts",
+      "reg2_hakimi_small",
+      "reg2_hakimi_large",
+      "reg2_mid_cuts",
+      "reg2_low_cuts",
+      "reg2_pair_disagree",
+      "event_H_overhead_n6",
+      "universal_block_mgf_grid",
+      "signed_single_coord_mgf_table"
+    ],
+    "checks_passed": 19
+  },
+  "fin8_and_parity_tables": {
+    "max_pair_weight": 110,
+    "parity_cases_checked": 64
+  },
+  "hakimi_and_wall_checks": {
+    "hakimi_benchmarks": 5,
+    "wall_kstrong_cases": 8
+  },
+  "mode": "certification",
+  "sharpness_small_orders": {
+    "brute_force_cases": 8,
+    "brute_force_orientations": 2158,
+    "pairs_checked": 42
+  },
+  "status": "PASS",
+  "verifier": "cpp17_zero_float"
+}
